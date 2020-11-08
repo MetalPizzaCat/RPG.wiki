@@ -2,5 +2,5 @@
 * ### Character
   * [Playing animations](https://github.com/CreativeMetalCat/RPG/wiki/Playing-animations)
 ## Documentaion
-* ### Character
+* ### ARPGCharacterBase
   * [virtual bool PlayFlipbookAnimation(UPaperFlipbook*Animation,float &length);](https://github.com/CreativeMetalCat/RPG/wiki/PlayFlipbookAnimation)
