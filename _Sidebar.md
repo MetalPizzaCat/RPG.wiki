@@ -1,4 +1,6 @@
 ## Helpful info and tutorials
+* ### Editor
+  * [Naming Rules](https://github.com/CreativeMetalCat/RPG/wiki/Naming-rules)
 * ### Character
   * [Playing animations](https://github.com/CreativeMetalCat/RPG/wiki/Playing-animations)
 * ### UI
