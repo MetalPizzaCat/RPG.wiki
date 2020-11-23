@@ -1,6 +1,7 @@
 ## Helpful info and tutorials
 * ### Editor
   * [Naming Rules](https://github.com/CreativeMetalCat/RPG/wiki/Naming-rules)
+  * [How to work around broken tables](https://github.com/CreativeMetalCat/RPG/wiki/How-to-work-around-broken-tables)
 * ### Character
   * [Playing animations](https://github.com/CreativeMetalCat/RPG/wiki/Playing-animations)
 * ### UI
