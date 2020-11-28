@@ -9,6 +9,9 @@ Please name your files like that  -> `D_<dialogname>`
 ## Designing the dialog
 ### Note
 For thebest explanation of basics of this system read [Plugin's Documentation](https://docs.google.com/document/d/1qw06osFKccB5mjqe_e7QvWssXS1U14wPRQkWPBWzTHE/edit). Please read it before continuing
+### Note
+Dialog Events And Conditions might need datatable row as  input. And while unreal will accept any table, please use only thsoe that *actually* store needed data
+![TableNote](https://github.com/CreativeMetalCat/Pictures/blob/main/DialogTableNote.png)
 ### Giving Quests
 If you want player to receive quest during dialog add dialog event `GiveQuest` and set what quest you want to give. Amount of quests that you can give is not limited
 ![GivingQuests](https://github.com/CreativeMetalCat/Pictures/blob/main/DialogGivingQuests.png)
