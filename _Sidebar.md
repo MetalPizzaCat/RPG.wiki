@@ -2,6 +2,8 @@
 * ### Editor
   * [Naming Rules](https://github.com/CreativeMetalCat/RPG/wiki/Naming-rules)
   * [How to work around broken tables](https://github.com/CreativeMetalCat/RPG/wiki/How-to-work-around-broken-tables)
+  * ### Dialogs
+    * [Adding new dialogs](https://github.com/CreativeMetalCat/RPG/wiki/Adding-new-dialogs)
 * ### Character
   * [Playing animations](https://github.com/CreativeMetalCat/RPG/wiki/Playing-animations)
 * ### UI
