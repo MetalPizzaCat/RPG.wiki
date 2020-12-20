@@ -1,6 +1,7 @@
 ## Helpful info and tutorials
 * ### Installing the project
   * [Installing project](https://github.com/CreativeMetalCat/RPG/wiki/Installing-project)
+  * [Setting up the Tiled Editor](https://github.com/CreativeMetalCat/RPG/wiki/Setting-up-the-the-Tiled-editor)
 * ### Editor
   * [Naming Rules](https://github.com/CreativeMetalCat/RPG/wiki/Naming-rules)
   * [How to work around broken tables](https://github.com/CreativeMetalCat/RPG/wiki/How-to-work-around-broken-tables)
