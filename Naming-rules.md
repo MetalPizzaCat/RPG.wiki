@@ -17,6 +17,8 @@ Example: `BP_Player`, `DT_Quests`
 * Paper2D
   * Sprite - `PS_`
   * Flipbook - `FB_`
+  * Tilesef - `TS_`
+  * TileMap - `TM_`
 * Data
   * Data Table - `DT_`
 * UI
