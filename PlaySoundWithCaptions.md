@@ -2,6 +2,7 @@
 Plays sound using default Play Sound but allows to add captions
 ## Info
 File - `Plugins/RPGCore/Source/RPGCore/Public/Audio/AudioCaptionFunctionLibrary.h`
+
 Class - `UAudioCaptionFunctionLibrary`
 
 ### Input
