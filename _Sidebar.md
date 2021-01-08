@@ -15,3 +15,4 @@
 ## Documentaion
 * ### ARPGCharacterBase
   * [virtual bool PlayFlipbookAnimation(UPaperFlipbook*Animation,float &length);](https://github.com/CreativeMetalCat/RPG/wiki/PlayFlipbookAnimation)
+  * [void UAudioCaptionFunctionLibrary::PlaySoundWithCaption(AActor* player, USoundBase* Sound, FAudioInfo info,float VolumeMultiplier, float PitchMultiplier, float StartTime,class USoundAttenuation* AttenuationSettings, USoundConcurrency* ConcurrencySettings)](https://github.com/CreativeMetalCat/RPG/wiki/PlaySoundWithCaptions)
