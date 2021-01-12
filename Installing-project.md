@@ -33,7 +33,7 @@ Right now if there is any change to code you will  need to redownload the *whole
 
 4)Install plugins
 
-4.0) Download plugins https://github.com/CreativeMetalCat/RPG/releases/tag/plugins
+4.0) Download plugins https://github.com/CreativeMetalCat/RPG/releases/download/plugins-1/Plugins.zip
 
 4.1) Open `Plugins` folder
 
@@ -73,4 +73,4 @@ Right now if there is any change to code you will  need to redownload the *whole
 
 1)Never post directly to `master` branch, create your own
 
-2)If you want to download all changes made to repo click `fetch`
+2)If you want to download all changes made to repo click `fetch`or `pull`
